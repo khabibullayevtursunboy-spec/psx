@@ -17,6 +17,12 @@ Botni ishga tushiring:
 python .\bot.py
 ```
 
+## Render sozlamalari
+
+- Build Command: `pip install -r requirements.txt`
+- Start Command: `python bot.py`
+- Environment Variables: `TELEGRAM_BOT_TOKEN` va `GROQ_API_KEY`
+
 `.env` maxfiy kalitlarni saqlaydi va Git orqali yuborilmaydi. Serverga joylaganda ham
 tokenlarni serverning environment variables/secrets sozlamalarida kiriting; repoga
 qo'shmang.
